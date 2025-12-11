@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="10" fill="#1e1e1e"/>
+  <path d="M15 50 Q 25 30, 35 50 T 55 50 T 75 50 T 95 50" stroke="#fbbf24" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M15 60 Q 30 40, 45 60 T 75 60" stroke="#fbbf24" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial Black" font-size="20" fill="#fbbf24">T1</text>
+</svg>
